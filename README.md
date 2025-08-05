@@ -20,7 +20,7 @@
 <b>⌨️ Keyboard:</b> Logitech G203 Prodigy<br />
 <b>🖱️ Mouses:</b><br />
 <b>└ 📈 Productive:</b> Rapoo MT760L<br />
-<b>└ 🕹️ Gaming:</b> Logitech G203 Lightsync RGB<br />
+<b>└ 🕹️ Gaming:</b> Logitech G305 LightSpeed Wireless<br />
 <b>🎮 Gaming Controler:</b> Playstation Dualshock 4 Wireless<br />
 <b>🔊 Speakers:</b> Mars Gaming MS7<br />
 <b>💺 Chair:</b> Carmen 7582 Black Ergonomic<br />
