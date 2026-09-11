@@ -17,7 +17,7 @@
 <h2>🖨️ PERIPHERY:</h2>
 <b>🖥️ Monitor:</b> MSI Optix MAG301RF<br />
 └ <b>🪝 Desk Mount:</b> Arctic Monitor Arm X1-3D<br />
-<b>⌨️ Keyboard:</b> Logitech G203 Prodigy<br />
+<b>⌨️ Keyboard:</b> Logitech G213 Prodigy<br />
 <b>🖱️ Mouses:</b><br />
 <b>└ 📈 Productive:</b> Rapoo MT760L<br />
 <b>└ 🕹️ Gaming:</b> Logitech G305 LightSpeed Wireless<br />
