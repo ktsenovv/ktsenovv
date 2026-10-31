@@ -2,7 +2,7 @@
 
 <h1>🖥️ MY RIG SPECS:</h1>
 <b>🧰 Case:</b> Lian Li O11 Dynamic Evo<br />
-<b>⚙️ Matherboard:</b> Gigabyte Z790 Aorus Elite X WiFi7<br />
+<b>⚙️ Matherboard:</b> Gigabyte Z790 Aorus Elite X WiFi7 Rev 1.0<br />
 <b>🔲 Processor:</b> Intel® Core™ i7 processor 14700K<br />
 <b>└ 🛡️ Secure Frame:</b> Thermalright LGA1700-BCF Black<br />
 <b>└ ❄️ AIO Cooler:</b> Arctic Liquid Freezer II 360<br />
