@@ -82,40 +82,6 @@ Beyond software, I'm also interested in PC hardware, IT infrastructure, artifici
 
 ---
 
-## 🖥️ My PC Setup
-
-### 🧰 Main Configuration
-
-| Component | Model |
-|---|---|
-| 🧰 Case | Lian Li O11 Dynamic Evo |
-| ⚙️ Motherboard | Gigabyte Z790 Aorus Elite X WiFi7 Rev. 1.0 |
-| 🔲 Processor | Intel® Core™ i7-14700K |
-| 🛡️ Secure Frame | Thermalright LGA1700-BCF Black |
-| ❄️ AIO Cooler | Arctic Liquid Freezer II 360 |
-| 💧 Thermal Paste | Arctic MX-6 |
-| 🎬 Graphics Card | Gigabyte GeForce RTX™ 4070 SUPER GAMING OC 12G |
-| 📊 RAM | G.Skill Trident Z5 RGB DDR5-7200, CL34-45-45-115, 1.40V, 32GB (2×16GB), Intel XMP |
-| 💾 SSD | Samsung 990 PRO PCIe 4.0 |
-| ⚡ Power Supply | Seasonic Vertex GX 1200W |
-| 🌀 Fans | Fractal Design Prisma AL-12 PWM |
-| 🖧 Fan Hub | ID-COOLING HA-02 ARGB |
-
-### 🖨️ Peripherals
-
-| Device | Model |
-|---|---|
-| 🖥️ Monitor | MSI Optix MAG301RF |
-| 🪝 Desk Mount | Arctic Monitor Arm X1-3D |
-| ⌨️ Keyboard | Logitech G213 Prodigy |
-| 🖱️ Productivity Mouse | Rapoo MT760L |
-| 🕹️ Gaming Mouse | Logitech G305 LIGHTSPEED Wireless |
-| 🎮 Gaming Controller | PlayStation DualShock 4 Wireless |
-| 🔊 Speakers | Mars Gaming MS7 |
-| 💺 Chair | Carmen 7582 Black Ergonomic |
-
----
-
 <div align="center">
 
 ### `while (true) { learn(); build(); improve(); }`
