@@ -120,6 +120,4 @@ Beyond software, I'm also interested in PC hardware, IT infrastructure, artifici
 
 ### `while (true) { learn(); build(); improve(); }`
 
-**Thanks for visiting my profile!** 🚀
-
 </div>
